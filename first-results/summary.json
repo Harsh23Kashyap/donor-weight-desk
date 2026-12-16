@@ -1,0 +1,49 @@
+{
+  "cases": 400,
+  "states": 50,
+  "quarters_per_state": 8,
+  "perturbation_delta": 0.005,
+  "negative_mass_cap": 0.1,
+  "metrics": {
+    "scm": {
+      "clean_rmse": 0.03549030544639754,
+      "perturbed_rmse": 0.03856194939324454,
+      "mean_l1": 1.0,
+      "mean_pre_rmse": 0.014158797641220243
+    },
+    "ascm": {
+      "clean_rmse": 0.016199943239316866,
+      "perturbed_rmse": 0.02497629207134607,
+      "mean_l1": 1.9007124245594051,
+      "mean_pre_rmse": 0.006621645751880219
+    },
+    "capped": {
+      "clean_rmse": 0.0322810418691582,
+      "perturbed_rmse": 0.03596941816812714,
+      "mean_l1": 1.1388299091276843,
+      "mean_pre_rmse": 0.012791648976001184
+    },
+    "ridge": {
+      "clean_rmse": 0.06212095395328609,
+      "perturbed_rmse": 0.06673357696157489,
+      "mean_l1": 1.9577632259298503,
+      "mean_pre_rmse": 0.03019400754288486
+    },
+    "mean": {
+      "clean_rmse": 0.19286203265983623,
+      "perturbed_rmse": 0.19690993435103726,
+      "mean_l1": 0.9999999999999999,
+      "mean_pre_rmse": 0.15176098526891185
+    }
+  },
+  "primary_delta": 0.010993126096781072,
+  "primary_ci95": [
+    -0.000770985301182886,
+    0.02156294650170205
+  ],
+  "case_wins": 148,
+  "case_ties": 142,
+  "case_losses": 110,
+  "cap_activated": 258,
+  "scope": "Source-formula Python implementation; no native R execution; conditional economic prediction, no causal effect inference."
+}

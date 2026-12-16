@@ -1,0 +1,18 @@
+{
+  "files": {
+    "PROTOCOL.md": "813c5403ced6d487aeb7194ede9dfe76f1eb25d56679a373086cfab4a765483d",
+    "INPUTS.json": "e4644bb49b9c766344ec00eaf88e20ea8a8eba3f8ec9591d52adc672d3f69276",
+    "SOURCE_READING.md": "aade143effc658790a5dfab5e16eeb8dccdd473ac38c278b40e1cc466820793d",
+    "study/collect.py": "0cc28c2a9c6655a11a6b1d8398f5e7ff8555b151c6f63e746030d71b2250cb55",
+    "study/analyze.py": "beb8c2c9a0cb309e8be7680eed3d4ac6ec96378810bc672cc162e68f2fadd010",
+    "sources/augmented-synthetic-control-v3.pdf": "6e1b5b106655f31e6fef67a852be8b0007d305713ca79cbe508d1d52f552930d",
+    "upstream/data/kansas.rda": "2a8e67cb6b8aa49298ab04ff58b9c3c15a7e1eaf7a2562911dee3dae37397c64",
+    "upstream/R/fit_synth.R": "af9c17f802fbd81f1d747e54971e55c585142fa9aae117602d3bbaedad2c07a7",
+    "upstream/R/ridge.R": "21a23c0b5b92a9b1f06bef80be4d798b63cde38956be8daef5df07433500c9f8",
+    "upstream/R/ridge_lambda.R": "2d3b1b55e48a361d54bcc89a79cd071f82f0fb2f8039cf6ec1b4ffabba0566fa",
+    "upstream/LICENSE.md": "f335c7821434982848f4c998cfa453f4e6a635ce559674b6e72c39e909fc25aa"
+  },
+  "source_commit": "7e70072232fe75057aa8b5d7af08c7e1aef53ae8",
+  "planned_cases": 400,
+  "planned_qp_calls": 9400
+}

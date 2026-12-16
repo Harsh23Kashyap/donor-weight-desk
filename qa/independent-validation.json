@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "cases": 400,
+  "qp_certificates": 9400,
+  "qp_max_stationarity": 1.484543805246874e-08,
+  "qp_max_feasibility": 1.9998852266964613e-08,
+  "max_dual_ridge_weight_difference": 1.6544723924205584e-11,
+  "max_cv_mean_difference": 1.612702809836164e-12,
+  "bootstrap_resamples": 10000,
+  "bootstrap_arithmetic_independently_recomputed": true,
+  "source_freeze_unchanged": true,
+  "native_R_execution": false
+}
